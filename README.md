@@ -11,6 +11,8 @@ Website: https://toolfoxly.com/
 - **PDF Converter** — Convert files to and from PDF, free and fast. https://toolfoxly.com/pdf-converter
 - **Passport Size Photo Maker** — Make passport size photos from any picture in seconds. https://toolfoxly.com/passport-size-photo-maker
 - **Image Compressor** — Shrink JPG, PNG and WebP photos without losing visible quality. https://toolfoxly.com/image-compressor
+- **Word Counter** — Count words, characters and sentences instantly. https://toolfoxly.com/word-counter
+- **QR Code Generator** — Make a free QR code for any link or text. https://toolfoxly.com/qr-code-generator
 
 More tools are added regularly. See the full list at https://toolfoxly.com/
 
